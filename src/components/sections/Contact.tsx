@@ -26,7 +26,7 @@ const Contact = () => {
             Let's <span className="gradient-text">Connect</span>
           </h2>
           <p className="text-slate-600 text-base sm:text-lg mb-8 sm:mb-12 leading-relaxed px-2">
-          I’m always excited to connect with people working in AI. I’m currently open to internship opportunities, undergraduate visiting programs, and research collaborations. If you’re interested in human-AI interaction, intelligent systems, or AI for learning, I’d love to hear from you.
+          I’m always excited to connect with people working in AI. I’m currently open to internship opportunities, undergraduate visiting programs, and research collaborations. If you’re interested in embodied AI, intelligent systems, or human-AI interaction, I’d love to hear from you.
           </p>
 
           <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 mb-8 sm:mb-12 px-2 sm:px-0">
