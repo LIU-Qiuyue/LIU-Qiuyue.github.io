@@ -63,6 +63,7 @@ const Contact = () => {
             </motion.a>
           </div>
 
+{/*
           <RevealCard delay={0.3}>
             <div className="mt-2 sm:mt-4">
               <motion.a
@@ -79,6 +80,7 @@ const Contact = () => {
               </motion.a>
             </div>
           </RevealCard>
+          */}
         </RevealCard>
       </div>
     </section>
