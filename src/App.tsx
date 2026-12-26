@@ -11,7 +11,7 @@ import Footer from './components/sections/Footer';
 const phrases = [
   'AI Engineering Undergraduate',
   'UI Designer',
-  'Full Stack Developer',
+  'Undergraduate Researcher',
 ];
 
 /** 每个短语完整显示后停留多久再开始删除（毫秒） */

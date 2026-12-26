@@ -63,9 +63,26 @@ export const B = ({ children }: { children: ReactNode }) => (
 
 export const experiences: Experience[] = [
   {
+    title: 'Undergraduate Researcher',
+    company: 'Precognition Lab',
+    period: '2026.06 - Present',
+    icon: (
+      <img
+        src="/logos/HKUST(GZ).svg"
+        alt=""
+      />
+    ),
+    tags: ['Robotics', 'Computer Vision', 'Model Training', 'Embodied AI'],
+    points: [
+      <>Contributed to the perception side of a tennis-robot research project, building the <B>ball-detection dataset</B> and training the detector.</>,
+      <>Work is <B>still at an early stage</B>; results are preliminary and <B>not yet published</B>.</>,
+    ],
+    color: 'from-[#F8C3C9] to-[#EE9CA7]',
+  },
+  {
     title: 'Core Organizer & Platform Builder',
     company: 'uniKorn Duxue Hub',
-    period: '2026.03 - Present',
+    period: '2026.03 - 2026.07',
     icon: (
       <img
         src="/logos/DuxueHub.svg"
